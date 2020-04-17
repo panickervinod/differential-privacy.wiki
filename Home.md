@@ -1,6 +1,8 @@
 Welcome to the differential-privacy wiki!
 
-COVID-19 App TODO
+GDP for COVID-19 
+
+TODOs:
 
 
 1. Source DP Use cases similar to animals & carrots that will work for the following data set. 
