@@ -11,4 +11,4 @@ https://drive.google.com/drive/folders/1iryTsSYOOkP8SdSCgWZbi_HRN_uQK87j
 
 2. Optimize the Size & build time for Containerized Docker Images.
 
-3. Understand impact of introducing multiple contributions for single user. ( Source few example of what can go wrong)
+3. Understand impact of introducing multiple contributions for single user. ( List what all should change and what can go wrong)
